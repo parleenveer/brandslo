@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rajesh Kumar — Digital Marketing Consultant & SaaS Founder. GoHighLevel automation, email/SMS retention, social media growth, paid ads, and Rolioh real estate outreach SaaS.">
+  <title>Rajesh Kumar | Digital Marketing & Automation Expert</title>
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+:root{color-scheme:dark;--bg:#000;--bg1:#0A0A0B;--line:rgba(255,255,255,.12);--tx:#F4F4F2;--mute:#8E8E95;--acc:#9DB7FF;--pad:clamp(20px,4vw,48px);--gut:max(var(--pad),calc(50vw - 680px + var(--pad)));--ease:cubic-bezier(.2,.7,.2,1)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:#000}
+body{font:400 1rem/1.6 'Inter Tight',system-ui,sans-serif;background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body.menu-open{overflow:hidden}
+h1,h2,h3,h4{font-weight:500;letter-spacing:-.04em;line-height:1}
+em{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.02em;font-size:1.06em}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+blockquote{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+::selection{background:var(--acc);color:#000}
+.container{width:100%;max-width:1360px;margin:0 auto;padding:0 var(--pad)}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:60}
+header::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(14px);opacity:0;transition:opacity .4s}
+.scrolled header::before{opacity:1}
+.header-inner{position:relative;max-width:none;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px}
+.logo{font-size:1.2rem;font-weight:500;letter-spacing:-.03em;grid-column:1}
+.logo span{color:var(--mute);transition:color .3s}
+.logo:hover span{color:var(--acc)}
+.header-cta{grid-column:2;padding:12px 22px}
+.tc{display:none;font-size:.8125rem;letter-spacing:.06em;color:var(--mute);font-variant-numeric:tabular-nums}
+.menu-btn{grid-column:3;display:grid;place-content:center;gap:6px;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:transparent;transition:background .3s}
+.menu-btn i{display:block;width:16px;height:1.5px;background:#fff;transition:transform .4s var(--ease),background .3s}
+.menu-btn:hover{background:#fff}
+.menu-btn:hover i{background:#000}
+.menu-open .menu-btn i:first-child{transform:translateY(3.75px) rotate(45deg)}
+.menu-open .menu-btn i:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+.roll{display:inline-flex;flex-direction:column;overflow:hidden;height:1.25em;line-height:1.25}
+.roll span{display:block;transition:transform .5s var(--ease)}
+a:hover .roll span{transform:translateY(-100%)}
+@media(max-width:899px){
+header nav{display:flex;position:fixed;inset:0;z-index:-1;flex-direction:column;justify-content:center;gap:6px;padding:100px var(--pad) 40px;background:#000;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .7s var(--ease),visibility 0s .7s}
+.menu-open header nav{clip-path:inset(0);visibility:visible;transition-delay:0s}
+header nav a{font-size:clamp(2.4rem,11vw,4rem);font-weight:500;letter-spacing:-.04em}}
+@media(min-width:900px){
+.header-inner{grid-template-columns:auto 1fr auto auto}
+header nav{grid-column:2;justify-self:center;display:flex;gap:34px}
+header nav a{font-size:.9375rem;color:var(--mute);transition:color .3s}
+header nav a:hover{color:#fff}
+.tc{display:block;grid-column:3}
+.header-cta{grid-column:4}
+.menu-btn{display:none}}
+
+/* buttons */
+.btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;padding:17px 30px;border:1px solid transparent;border-radius:999px;font:500 .9375rem/1 'Inter Tight',sans-serif;white-space:nowrap;transition:color .4s var(--ease),border-color .4s,transform .35s var(--ease)}
+.btn::before{content:'';position:absolute;z-index:-1;left:var(--x,50%);top:var(--y,50%);width:0;aspect-ratio:1;border-radius:50%;background:var(--acc);transform:translate(-50%,-50%);transition:width .6s var(--ease)}
+.btn:hover::before{width:340%}
+.btn-primary{background:#fff;color:#000}
+.btn-ghost{border-color:rgba(255,255,255,.28);color:var(--tx)}
+.btn-ghost::before{background:#fff}
+.btn-ghost:hover{color:#000;border-color:#fff}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* hero */
+section{padding:clamp(80px,12vw,160px) 0}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 40px;overflow:hidden}
+.orb{position:absolute;right:-6%;top:50%;width:min(76vw,900px);aspect-ratio:1;transform:translateY(-50%);pointer-events:none}
+.hero .container{position:relative;z-index:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.hero-badge{grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;gap:10px;padding:8px 16px;margin-bottom:28px;border:1px solid var(--line);border-radius:999px;font-size:.8125rem;color:var(--mute)}
+.hero-badge::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--acc);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.hero h1{grid-column:1/-1;max-width:11em;margin-bottom:clamp(32px,5vw,64px);font-size:clamp(2.8rem,7.6vw,8rem);line-height:.96}
+.hero .lead{grid-column:1/-1;max-width:48ch;font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.55;color:var(--mute)}
+.hero .hero-actions{grid-column:1/-1;margin-top:28px}
+@media(min-width:900px){.hero .lead{grid-column:1/8}.hero .hero-actions{grid-column:8/-1;justify-content:flex-end;align-self:end;margin-top:0}}
+.hero-stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,1fr);margin-top:clamp(40px,6vw,80px);border-top:1px solid var(--line)}
+@media(min-width:760px){.hero-stats{grid-template-columns:repeat(4,1fr)}}
+.stat{display:flex;flex-direction:column;gap:6px;padding:22px 16px 0 0}
+.stat-value{font-size:clamp(1.8rem,3vw,2.6rem);font-weight:500;letter-spacing:-.04em;line-height:1}
+.stat-label{font-size:.875rem;color:var(--mute)}
+.clock{position:absolute;right:var(--pad);top:96px;z-index:1;display:inline-flex;align-items:center;gap:10px;font-size:.8125rem;color:var(--mute)}
+.clock i{width:6px;height:6px;border-radius:50%;background:#3ddc84;animation:pulse 2s ease-in-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+.hero .container>*{animation:rise 1.1s var(--ease) both}
+.hero .container>:nth-child(2){animation-delay:.1s}
+.hero .container>:nth-child(3){animation-delay:.22s}
+.hero .container>:nth-child(4){animation-delay:.32s}
+.hero .container>:nth-child(5){animation-delay:.46s}
+
+/* section headers */
+.section-header{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:20px;padding-top:28px;margin-bottom:clamp(40px,6vw,80px)}
+.section-header::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:var(--line)}
+.section-header .micro{grid-column:1/-1;font-size:.8125rem;color:var(--acc)}
+.section-header h2{grid-column:1/-1;font-size:clamp(2.2rem,5.4vw,5rem)}
+.section-header p{grid-column:1/-1;max-width:40ch;color:var(--mute)}
+@media(min-width:900px){.section-header h2{grid-column:1/9;grid-row:2}.section-header p{grid-column:9/-1;grid-row:2;align-self:end}}
+.js .section-header::before{transform:scaleX(0);transform-origin:left;transition:transform 1.3s var(--ease)}
+.js .section-header h2,.js .section-header p{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease) .15s,transform .9s var(--ease) .15s}
+.js .section-header.in::before{transform:none}
+.js .section-header.in h2,.js .section-header.in p{opacity:1;transform:none}
+
+/* about */
+.about-grid{display:grid;gap:56px}
+@media(min-width:960px){.about-grid{grid-template-columns:7fr 5fr;gap:96px}}
+.about-text h3{margin-bottom:24px;font-size:1rem;font-weight:500;letter-spacing:0;color:var(--mute)}
+.about-text p{margin-bottom:22px;font-size:clamp(1.1rem,1.5vw,1.4rem);line-height:1.55;letter-spacing:-.01em;color:#D9D9DC}
+.about-text strong{font-weight:500;color:#fff;border-bottom:1px solid var(--acc)}
+.highlight{display:grid;grid-template-columns:40px 1fr;gap:18px;padding:26px 0;border-top:1px solid var(--line);transition:opacity .4s}
+.highlight:last-child{border-bottom:1px solid var(--line)}
+.about-highlights:hover .highlight:not(:hover){opacity:.35}
+.highlight-icon svg{width:24px;height:24px;color:var(--acc);transition:transform .5s var(--ease)}
+.highlight:hover .highlight-icon svg{transform:translateX(6px) scale(1.12)}
+.highlight h4{margin-bottom:6px;font-size:1.2rem;letter-spacing:-.02em}
+.highlight p{font-size:.9375rem;line-height:1.55;color:var(--mute)}
+
+/* services stepper */
+.services-grid{position:relative;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*var(--gut));padding-inline:var(--gut);scroll-padding-inline:var(--gut);padding-bottom:4px}
+.services-grid::-webkit-scrollbar{display:none}
+.services-grid.drag{scroll-snap-type:none;user-select:none;cursor:grabbing}
+.service-card,.testimonial{position:relative;overflow:hidden;border:1px solid var(--line);background:var(--bg1);transition:transform .5s var(--ease),border-color .4s,opacity .4s}
+.service-card::before,.testimonial::before{content:'';position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(157,183,255,.16),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+.service-card>*,.testimonial>*{position:relative}
+.service-card:hover,.testimonial:hover{border-color:rgba(255,255,255,.3)}
+.service-card:hover::before,.testimonial:hover::before{opacity:1}
+.service-card{flex:0 0 min(84vw,420px);min-height:380px;display:flex;flex-direction:column;padding:32px;border-radius:28px;scroll-snap-align:start}
+.service-card:hover{transform:translateY(-8px)}
+.service-category{align-self:flex-start;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.8125rem;color:var(--mute);transition:color .3s,border-color .3s}
+.service-card:hover .service-category{color:var(--acc);border-color:var(--acc)}
+.service-card h3{margin:auto 0 16px;padding-top:40px;font-size:clamp(1.7rem,2.4vw,2.2rem);line-height:1.05}
+.service-card p{font-size:.9375rem;line-height:1.6;color:var(--mute)}
+.stepper{display:flex;align-items:center;gap:20px;margin-top:32px}
+.step-btn{display:grid;place-items:center;width:54px;height:54px;border:1px solid var(--line);border-radius:50%;background:transparent;transition:background .3s,color .3s,opacity .3s}
+.step-btn svg{width:20px;height:20px}
+.step-btn:hover:not(:disabled){background:#fff;color:#000}
+.step-btn:disabled{opacity:.3;cursor:default}
+.count{font-size:.9375rem;color:var(--mute);font-variant-numeric:tabular-nums}
+
+/* products */
+.products-grid{display:grid;gap:16px}
+@media(min-width:960px){.products-grid{grid-template-columns:1fr 1fr}}
+.product-card{--cp:clamp(24px,3vw,40px);position:relative;overflow:hidden;display:flex;flex-direction:column;padding:var(--cp);border:1px solid var(--line);border-radius:32px;background:var(--bg1);transition:border-color .4s}
+.product-card:hover{border-color:rgba(255,255,255,.3)}
+.product-card::before{content:'';display:block;flex:none;height:220px;margin:calc(-1*var(--cp)) calc(-1*var(--cp)) 28px;background:radial-gradient(60% 90% at 25% 110%,rgba(157,183,255,.85),transparent 70%),radial-gradient(50% 70% at 85% -10%,rgba(255,255,255,.28),transparent 70%),linear-gradient(#0b0b12,#0b0b12);background-size:140% 140%;animation:drift 9s ease-in-out infinite alternate;transition:transform .9s var(--ease)}
+.product-card:last-child::before{background:radial-gradient(60% 90% at 75% 110%,rgba(255,255,255,.5),transparent 70%),radial-gradient(50% 70% at 15% -10%,rgba(157,183,255,.5),transparent 70%),linear-gradient(#101012,#101012);background-size:140% 140%}
+@keyframes drift{to{background-position:100% 100%}}
+.product-card:hover::before{transform:scale(1.07)}
+.product-card::after{content:'';position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(157,183,255,.09),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+.product-card:hover::after{opacity:1}
+.product-status{align-self:flex-start;margin-bottom:22px;padding:6px 14px;border:1px solid var(--acc);border-radius:999px;font-size:.8125rem;color:var(--acc)}
+.product-card h3{margin-bottom:16px;font-size:clamp(2.4rem,4vw,3.4rem)}
+.product-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.product-meta span{padding:5px 12px;border:1px solid var(--line);border-radius:999px;font-size:.8125rem;color:var(--mute)}
+.product-card p{margin-bottom:24px;font-size:1rem;line-height:1.65;color:#C9C9CE}
+.product-features{display:grid;gap:10px;margin-bottom:32px;font-size:.9375rem}
+.product-features li{display:flex;gap:10px;align-items:flex-start}
+.product-features svg{width:18px;height:18px;flex:none;margin-top:3px;color:var(--acc)}
+.product-price{margin-top:auto;margin-bottom:18px;font-size:3rem;font-weight:500;letter-spacing:-.05em;line-height:1}
+.product-price span{font-size:1rem;letter-spacing:0;color:var(--mute)}
+.product-card .btn{width:100%}
+
+/* proof as a hover list */
+.proof-grid{border-bottom:1px solid var(--line)}
+.proof-card{position:relative;isolation:isolate;overflow:hidden;display:grid;gap:6px;align-items:baseline;padding:26px 0;border-top:1px solid var(--line);transition:color .4s,padding .5s var(--ease)}
+.proof-card::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--tx);transform:scaleY(0);transform-origin:bottom;transition:transform .5s var(--ease)}
+.proof-card:hover::before{transform:none}
+.proof-card:hover{color:#000;padding-inline:20px}
+.proof-value{font-size:clamp(2.6rem,6.4vw,6rem);font-weight:500;letter-spacing:-.05em;line-height:1}
+.proof-label{font-size:1rem;color:var(--mute);transition:color .4s}
+.proof-card:hover .proof-label{color:#2A2A2E}
+@media(min-width:760px){.proof-card{grid-template-columns:minmax(0,1.1fr) 1fr;padding-block:clamp(16px,2vw,28px)}}
+
+/* testimonials */
+.testimonials-grid{columns:1;column-gap:24px}
+@media(min-width:900px){.testimonials-grid{columns:2}}
+.testimonial{break-inside:avoid;margin-bottom:24px;padding:32px;border-radius:24px}
+.testimonials-grid:hover .testimonial:not(:hover){opacity:.4}
+.testimonial:hover{transform:translateY(-4px)}
+.testimonial-content{margin-bottom:28px;font-size:1.15rem;line-height:1.55;letter-spacing:-.01em}
+.testimonial-author{display:flex;align-items:center;gap:12px}
+.author-avatar{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;font-size:.8125rem;color:var(--acc)}
+.author-info{display:flex;flex-direction:column;line-height:1.3}
+.author-role{font-size:.8125rem;color:var(--mute)}
+
+/* certifications */
+.certs-grid{border-bottom:1px solid var(--line)}
+.cert{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;padding:24px 0;border-top:1px solid var(--line);transition:padding .5s var(--ease)}
+.cert:hover{padding-left:24px}
+.cert-name{font-size:clamp(1.2rem,2vw,1.75rem);font-weight:500;letter-spacing:-.025em;transition:color .3s}
+.cert:hover .cert-name{color:var(--acc)}
+.cert-issuer{color:var(--mute)}
+
+/* closing */
+.cta-section{position:relative;overflow:hidden;padding:clamp(100px,16vw,220px) 0}
+.cta-section::before{content:'';position:absolute;inset:0;background:radial-gradient(600px circle at var(--mx,70%) var(--my,40%),rgba(157,183,255,.14),transparent 60%);pointer-events:none}
+.cta-section .container{position:relative}
+.cta-section h2{max-width:9em;margin-bottom:32px;font-size:clamp(3rem,10vw,10rem);line-height:.92;letter-spacing:-.05em}
+.cta-section h2 em{color:var(--acc)}
+.cta-section .lead{max-width:48ch;margin-bottom:40px;font-size:clamp(1.1rem,1.5vw,1.35rem);color:var(--mute)}
+.cta-section .hero-actions{margin-top:0}
+.cta-section .btn{padding:21px 36px;font-size:1rem}
+.cta-section .small{margin-top:36px;font-size:.9375rem;color:var(--mute)}
+.cta-section .small a{color:var(--tx);border-bottom:1px solid var(--line);transition:border-color .3s}
+.cta-section .small a:hover{border-color:var(--acc)}
+
+/* footer */
+footer{padding:80px 0 32px;border-top:1px solid var(--line)}
+.footer-grid{display:grid;gap:48px;margin-bottom:72px}
+@media(min-width:600px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.footer-grid{grid-template-columns:2fr 1fr 1fr 1fr}}
+.footer-brand .logo{display:block;margin-bottom:20px;font-size:clamp(2rem,4.6vw,4.2rem);line-height:1;letter-spacing:-.05em}
+.footer-brand p{max-width:34ch;font-size:.9375rem;color:var(--mute)}
+.footer-column h4{margin-bottom:16px;font-size:.8125rem;font-weight:400;letter-spacing:0;color:var(--mute)}
+.footer-column ul{display:grid;gap:10px}
+.footer-column a{font-size:1rem;color:var(--tx)}
+.footer-bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:24px;border-top:1px solid var(--line);font-size:.8125rem;color:var(--mute)}
+.footer-bottom .clock{position:static}
+.footer-links{display:flex;gap:24px}
+.footer-links a{transition:color .3s}
+.footer-links a:hover{color:#fff}
+.totop{position:fixed;right:20px;bottom:20px;z-index:55;display:grid;place-items:center;width:48px;height:48px;border:1px solid var(--line);border-radius:50%;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .4s,background .3s,color .3s}
+.totop svg{width:18px;height:18px}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:#fff;color:#000}
+
+/* cursor ring (fine pointers only) */
+.ring{position:fixed;left:0;top:0;z-index:100;width:36px;height:36px;margin:-18px 0 0 -18px;border:1px solid #fff;border-radius:50%;mix-blend-mode:difference;pointer-events:none;opacity:0;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background .3s,opacity .3s}
+.ring.on{opacity:1}
+.ring.big{width:72px;height:72px;margin:-36px 0 0 -36px;background:#fff}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+  </style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Rajesh Kumar — Home">Rajesh <span>Kumar</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#proof">Results</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary header-cta">Book a Call</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <span class="hero-badge">Digital Marketing Consultant & SaaS Founder</span>
+        <h1 id="hero-title">I build automation systems that grow revenue while you <em>sleep</em></h1>
+        <p class="lead">10+ years helping luxury real estate, e-commerce, and service businesses scale with GoHighLevel automation, email/SMS retention, and paid social — plus Rolioh, my real estate outreach SaaS.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Book a Discovery Call</a>
+          <a href="#services" class="btn btn-ghost">View Services</a>
+        </div>
+        <div class="hero-stats" aria-label="Key metrics">
+          <div class="stat">
+            <span class="stat-value">1,000+</span>
+            <span class="stat-label">Stylists automated</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">65%</span>
+            <span class="stat-label">No-show reduction</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">60%</span>
+            <span class="stat-label">Churn reduction</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">52K</span>
+            <span class="stat-label">IG followers in 6mo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="micro">About Me</span>
+          <h2 id="about-title">10+ years turning attention into revenue</h2>
+          <p>From managing digital operations for a 1,000+ stylist education platform to building my own compliance-first SaaS, I specialize in systems that compound.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <h3>Background</h3>
+            <p>I've spent the last decade running end-to-end digital marketing for clients across luxury real estate, e-commerce, SaaS, education, and hospitality. My sweet spot is the intersection of automation architecture and creative strategy — building workflows in GoHighLevel, ClickFunnels, and custom stacks that replace manual work with predictable revenue.</p>
+            <p>In 2024, I founded <strong>Rolioh</strong>, a real estate outreach SaaS for investors. It includes <strong>Offer Sender</strong> (live, $29.99/mo) for underwriting 3 offer types per listing with real amortization math, and <strong>SMS Blaster</strong> (private beta) for compliant cold texting at 500/day per warmed number. Both run on BYO infrastructure — your Twilio/Telnyx, your Gmail/Outlook — so you own your reputation.</p>
+            <p>I'm based in Pakistan, work globally (USA, Australia, emerging markets), and believe remote async delivery beats timezone overlap every time.</p>
+          </div>
+          <div class="about-highlights">
+            <article class="highlight">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <div class="highlight-content">
+                <h4>Automation-First</h4>
+                <p>GoHighLevel expert — 1,000+ stylist workflows, 65% no-show reduction, 60% churn reduction via SMS/email sequences.</p>
+              </div>
+            </article>
+            <article class="highlight">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+              </div>
+              <div class="highlight-content">
+                <h4>Compliance Engineering</h4>
+                <p>Built TCPA-safe (STOP handling, quiet hours, opt-out injection) and CAN-SPAM auto-injection into Rolioh's send path.</p>
+              </div>
+            </article>
+            <article class="highlight">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              </div>
+              <div class="highlight-content">
+                <h4>Metrics-Driven</h4>
+                <p>40%+ email open rates, 50% traffic growth, 30% sales increases — every engagement tied to measurable outcomes.</p>
+              </div>
+            </article>
+            <article class="highlight">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <div class="highlight-content">
+                <h4>Global Remote</h4>
+                <p>Delivering for US, AU, and emerging market clients from Pakistan — async, deliverable-based, no timezone constraints.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section-alt" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="micro">Services</span>
+          <h2 id="services-title">What I deliver for clients</h2>
+          <p>Outcome-based engagements — no hourly, no retainers without clear KPIs. Every service ties to a measurable metric.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-category">Automation</span>
+            <h3>GoHighLevel Automation Setup</h3>
+            <p>Custom workflows, booking/retention automation, review generation, SMS/email sequences. $2–5K setup + $1–3K/mo retainer.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-category">Retention</span>
+            <h3>Email/SMS Retention Systems</h3>
+            <p>Lifecycle sequences (welcome, nurture, winback), deliverability setup, segmentation, A/B testing. $1–3K/mo retainer.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-category">Growth</span>
+            <h3>Social Media Growth (Organic)</h3>
+            <p>Strategy, content calendar, Reels/carousels/stories, hashtag optimization, engagement systems. $3–10K strategy + $2–5K/mo execution.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-category">Paid Ads</span>
+            <h3>Paid Social Management</h3>
+            <p>Meta/LinkedIn/TikTok campaigns, creative testing, audience structure, attribution, CAC/ROAS optimization. 15–20% ad spend + $2–5K/mo mgmt.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-category">Niche</span>
+            <h3>Luxury RE Marketing Package</h3>
+            <p>Full-funnel (organic + paid + influencer), listing marketing, buyer nurture, compliance-safe outreach. $5–15K/mo.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-category">E-comm</span>
+            <h3>E-Commerce Growth (Shopify/WP)</h3>
+            <p>Listings, descriptions, SEO, email/SMS flows, influencer collabs, conversion optimization. $3–8K/mo or 10–20% rev share.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-category">Build</span>
+            <h3>SaaS Build / Consulting</h3>
+            <p>Full-stack build (backend, frontend, auth, billing, compliance, deployment), equity advisory. $50–150K/project or equity.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-category">Compliance</span>
+            <h3>SMS/TCPA Compliance Audit</h3>
+            <p>TCPA/CAN-SPAM audit, send-path enforcement review, warm-up/rotation config, deliverability test. $5–15K/project.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-category">Deliverability</span>
+            <h3>Deliverability Audit & Setup</h3>
+            <p>SPF/DKIM/DMARC, warm-up plan, list hygiene, ESP config, reputation monitoring. $3–10K/project.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products (SaaS) -->
+    <section id="products" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="micro">Products</span>
+          <h2 id="products-title">Rolioh — Real Estate Outreach SaaS</h2>
+          <p>Built for wholesalers, flippers, land investors, creative finance, and acquisition teams. BYO infrastructure — your numbers, your inboxes, your reputation.</p>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <span class="product-status">Live • 7-day free trial</span>
+            <h3>Offer Sender</h3>
+            <div class="product-meta">
+              <span>$29.99/mo</span>
+              <span>Gmail/Outlook OAuth</span>
+              <span>CAN-SPAM auto-injected</span>
+            </div>
+            <p>Underwrites 3 offers (cash / seller-finance / subject-to) per listing, emails LOIs from your inbox, real amortization math, flags underwater deals.</p>
+            <ul class="product-features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>3 offer structures per listing</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Real amortization schedules</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Underwater deal detection</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Daily caps & quiet hours</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>BYO Gmail/Outlook via OAuth</li>
+            </ul>
+            <div class="product-price">$29.99<span>/mo</span></div>
+            <a href="https://rolioh.com/offer-sender" target="_blank" rel="noopener" class="btn btn-primary">Try Free for 7 Days</a>
+          </article>
+          <article class="product-card">
+            <span class="product-status">Private Beta • Installer by request</span>
+            <h3>SMS Blaster</h3>
+            <div class="product-meta">
+              <span>500 texts/day/number</span>
+              <span>Twilio/Telnyx BYO</span>
+              <span>TCPA-safe architecture</span>
+            </div>
+            <p>Web-based SaaS sending AI-drafted cold texts from your own Twilio/Telnyx numbers. Spintax/merge tags, 28-day warm-up, coolest-first rotation, ranked reply inbox.</p>
+            <ul class="product-features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>500 texts/day per warmed number</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>28-day warm-up schedule</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Coolest-first rotation</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>STOP handling & opt-out injection</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Ranked reply inbox</li>
+            </ul>
+            <div class="product-price">TBD<span>/mo</span></div>
+            <a href="https://rolioh.com/sms-blaster" target="_blank" rel="noopener" class="btn btn-ghost">Request Beta Access</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof / Metrics -->
+    <section id="proof" class="section-alt" aria-labelledby="proof-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="micro">Results</span>
+          <h2 id="proof-title">Metrics that matter</h2>
+          <p>Every number below comes from a real client engagement — not benchmarks, not projections.</p>
+        </div>
+        <div class="proof-grid">
+          <article class="proof-card">
+            <div class="proof-value">1,000+</div>
+            <div class="proof-label">Stylists on GoHighLevel workflows</div>
+          </article>
+          <article class="proof-card">
+            <div class="proof-value">65%</div>
+            <div class="proof-label">No-show reduction (salons)</div>
+          </article>
+          <article class="proof-card">
+            <div class="proof-value">60%</div>
+            <div class="proof-label">Churn reduction (education)</div>
+          </article>
+          <article class="proof-card">
+            <div class="proof-value">40%+</div>
+            <div class="proof-label">Email open rates (consistent)</div>
+          </article>
+          <article class="proof-card">
+            <div class="proof-value">52K</div>
+            <div class="proof-label">IG followers in 6 months</div>
+          </article>
+          <article class="proof-card">
+            <div class="proof-value">50%</div>
+            <div class="proof-label">Traffic increase (e-comm)</div>
+          </article>
+          <article class="proof-card">
+            <div class="proof-value">30%</div>
+            <div class="proof-label">Sales increase (e-comm)</div>
+          </article>
+          <article class="proof-card">
+            <div class="proof-value">$50K+</div>
+            <div class="proof-label">Bookings in single quarter</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="micro">Reviews</span>
+          <h2 id="testimonials-title">What clients say</h2>
+          <p>Verbatim recommendations from LinkedIn and direct client feedback.</p>
+        </div>
+        <div class="testimonials-grid">
+          <article class="testimonial">
+            <blockquote class="testimonial-content">"Raj built our entire GoHighLevel infrastructure from scratch — booking, retention, review automation. We went from chaotic spreadsheets to 1,000+ stylists running on autopilot. 65% fewer no-shows, 60% less churn. He thinks in systems, not tasks."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">CF</div>
+              <div class="author-info">
+                <span class="author-name">Confidential Client</span>
+                <span class="author-role">Founder, Online Stylist Education Platform</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial">
+            <blockquote class="testimonial-content">"The SMS automation Raj set up for our salon clients cut no-shows by almost two-thirds. The review generation alone paid for the retainer in month one. He knows GHL better than anyone I've worked with."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">SO</div>
+              <div class="author-info">
+                <span class="author-name">Salon Owner</span>
+                <span class="author-role">Beauty Business Automation Client</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial">
+            <blockquote class="testimonial-content">"Raj took our luxury real estate Instagram from 0 to 50% follower growth in six months. His content strategy matched the brand voice perfectly, and the paid campaigns delivered 3–5x ROAS consistently."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">RL</div>
+              <div class="author-info">
+                <span class="author-name">Ray Voltage Beauty</span>
+                <span class="author-role">Upwork Client — Luxury Real Estate</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial">
+            <blockquote class="testimonial-content">"Cornerstone Media saw a 2x increase in quarterly e-commerce sales and 40% organic traffic growth under Raj's management. He integrates content, email, and paid social into one coherent system — not siloed tactics."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">CM</div>
+              <div class="author-info">
+                <span class="author-name">Cornerstone Media</span>
+                <span class="author-role">Upwork Client — E-Commerce</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial">
+            <blockquote class="testimonial-content">"Raj's Rolioh Offer Sender is the only tool I've seen that does real amortization math on seller-finance and subject-to offers. The compliance layer (TCPA, CAN-SPAM) is baked in, not bolted on. That matters."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">RI</div>
+              <div class="author-info">
+                <span class="author-name">Real Estate Investor</span>
+                <span class="author-role">Rolioh Offer Sender Beta User</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial">
+            <blockquote class="testimonial-content">"I've worked with dozens of freelancers on Upwork over 8 years. Raj is in the top 1%. He delivers strategy AND execution, communicates proactively, and his weekly reports actually have insights — not just vanity metrics."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">UP</div>
+              <div class="author-info">
+                <span class="author-name">Upwork Client</span>
+                <span class="author-role">Multiple Engagements (2016–Present)</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section-alt" aria-labelledby="certs-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="micro">Credentials</span>
+          <h2 id="certs-title">Verified certifications</h2>
+        </div>
+        <div class="certs-grid">
+          <article class="cert">
+            <div class="cert-name">Meta Social Media Marketing Professional</div>
+            <div class="cert-issuer">Meta • 2025</div>
+          </article>
+          <article class="cert">
+            <div class="cert-name">Generative AI for Growth Marketing</div>
+            <div class="cert-issuer">IBM • 2025</div>
+          </article>
+          <article class="cert">
+            <div class="cert-name">Generative AI for Digital Marketing</div>
+            <div class="cert-issuer">IBM • 2025</div>
+          </article>
+          <article class="cert">
+            <div class="cert-name">Certified Digital Marketing Associate (CDMA)</div>
+            <div class="cert-issuer">Digital Marketing Institute • 2023</div>
+          </article>
+          <article class="cert">
+            <div class="cert-name">Inbound Marketing Certified</div>
+            <div class="cert-issuer">HubSpot • 2021</div>
+          </article>
+          <article class="cert">
+            <div class="cert-name">Entrepreneurship in Emerging Economies</div>
+            <div class="cert-issuer">Harvard Business School • 2019</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="cta-section" aria-labelledby="cta-title">
+      <div class="container">
+        <h2 id="cta-title">Ready to build systems that <em>compound?</em></h2>
+        <p class="lead">Let's talk about your automation, retention, or growth goals. Discovery calls are 30 minutes, no pitch — just clarity on what's possible.</p>
+        <div class="hero-actions">
+          <a href="https://calendly.com/your-link" target="_blank" rel="noopener" class="btn btn-primary">Book a Discovery Call</a>
+          <a href="mailto:raj@brandslo.net" class="btn btn-ghost">Email Me</a>
+        </div>
+        <p class="small">Or connect on <a href="https://linkedin.com/in/rajexhkumar" target="_blank" rel="noopener">LinkedIn</a> • <a href="https://rolioh.com" target="_blank" rel="noopener">Rolioh</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo" aria-label="Rajesh Kumar — Home">Rajesh <span>Kumar</span></a>
+          <p>Digital marketing consultant & SaaS founder. Building automation systems for luxury real estate, e-commerce, and service businesses worldwide.</p>
+        </div>
+        <nav class="footer-column" aria-label="Services">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">GoHighLevel Automation</a></li>
+            <li><a href="#services">Email/SMS Retention</a></li>
+            <li><a href="#services">Social Media Growth</a></li>
+            <li><a href="#services">Paid Social Management</a></li>
+            <li><a href="#services">Luxury RE Marketing</a></li>
+            <li><a href="#services">E-Commerce Growth</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-column" aria-label="Products">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="https://rolioh.com/offer-sender" target="_blank" rel="noopener">Rolioh Offer Sender</a></li>
+            <li><a href="https://rolioh.com/sms-blaster" target="_blank" rel="noopener">Rolioh SMS Blaster</a></li>
+            <li><a href="#services">Compliance Audit</a></li>
+            <li><a href="#services">Deliverability Setup</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-column" aria-label="Connect">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://linkedin.com/in/rajexhkumar" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://rolioh.com" target="_blank" rel="noopener">Rolioh</a></li>
+            <li><a href="mailto:raj@brandslo.net">Email</a></li>
+            <li><a href="#contact">Book a Call</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Rajesh Kumar. All rights reserved.</p>
+        <nav class="footer-links" aria-label="Legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+<script>
+(()=>{
+const d=document,R=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const $=(s,e=d)=>e.querySelector(s),$$=(s,e=d)=>[...e.querySelectorAll(s)],p2=n=>String(n).padStart(2,'0');
+const ICON=(p)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+p+'"/></svg>';
+
+/* back to top + header state */
+const tt=d.createElement('button');tt.className='totop';tt.type='button';tt.setAttribute('aria-label','Back to top');tt.innerHTML=ICON('M12 19V5M6 11l6-6 6 6');
+tt.onclick=()=>scrollTo({top:0,behavior:R?'auto':'smooth'});d.body.appendChild(tt);
+const onScroll=()=>{d.body.classList.toggle('scrolled',scrollY>40);tt.classList.toggle('show',scrollY>innerHeight)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* header: film timecode + menu button */
+const inner=$('.header-inner'),cta=$('.header-cta'),nav=$('header nav');
+const tc=d.createElement('span');tc.className='tc';tc.setAttribute('aria-hidden','true');tc.textContent='00:00:00:00';inner.insertBefore(tc,cta);
+if(!R){let last=-1;const t0=performance.now();(function f(now){const fr=Math.floor((now-t0)/1000*24);if(fr!==last){last=fr;const s=Math.floor(fr/24);tc.textContent=[Math.floor(s/3600),Math.floor(s/60)%60,s%60,fr%24].map(p2).join(':')}requestAnimationFrame(f)})(t0)}
+const mb=d.createElement('button');mb.className='menu-btn';mb.type='button';mb.setAttribute('aria-label','Menu');mb.setAttribute('aria-expanded','false');mb.innerHTML='<i></i><i></i>';inner.appendChild(mb);
+const closeMenu=()=>{d.body.classList.remove('menu-open');mb.setAttribute('aria-expanded','false')};
+mb.onclick=()=>{mb.setAttribute('aria-expanded',d.body.classList.toggle('menu-open'))};
+$$('a',nav).forEach(a=>a.addEventListener('click',closeMenu));
+addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+
+/* text roll on nav + footer links */
+$$('header nav a,.footer-column a').forEach(a=>{const t=a.textContent,w=d.createElement('span');w.className='roll';[0,1].forEach(i=>{const s=d.createElement('span');s.textContent=t;if(i)s.setAttribute('aria-hidden','true');w.appendChild(s)});a.textContent='';a.appendChild(w)});
+
+/* Pakistan clock */
+const fmt=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'Asia/Karachi'});
+const mkClock=()=>{const c=d.createElement('span');c.className='clock';c.innerHTML='<i></i><b></b>';return c};
+const clocks=[mkClock(),mkClock()],hero=$('.hero');
+hero.appendChild(clocks[0]);$('.footer-bottom').insertBefore(clocks[1],$('.footer-links'));
+const tick=()=>{const t='It\u2019s '+fmt.format(new Date())+' in Pakistan';clocks.forEach(c=>{c.lastChild.textContent=t})};tick();setInterval(tick,15000);
+
+/* hero: wireframe torus that follows the pointer */
+const cv=d.createElement('canvas');cv.className='orb';cv.setAttribute('aria-hidden','true');hero.prepend(cv);
+const g=cv.getContext('2d'),U=40,V=16,P=[];let W,H,mx=0,my=0,sx=0,sy=0;
+for(let i=0;i<U;i++)for(let j=0;j<V;j++){const u=i/U*6.2832,v=j/V*6.2832,r=1+.42*Math.cos(v);P.push([r*Math.cos(u),r*Math.sin(u),.42*Math.sin(v)])}
+const size=()=>{const k=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*k;cv.height=H*k;g.setTransform(k,0,0,k,0,0)};
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5;my=(e.clientY-r.top)/r.height-.5});
+const draw=t=>{
+  sx+=(mx-sx)*.05;sy+=(my-sy)*.05;
+  const a=(R?.6:t*.00018)+sy*1.4,b=(R?.4:t*.00026)+sx*1.8,ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b),s=Math.min(W,H)*.3,f=4.2;
+  const Q=P.map(([x,y,z])=>{const y1=y*ca-z*sa,z1=y*sa+z*ca,x1=x*cb+z1*sb,z2=-x*sb+z1*cb,k=f/(f+z2);return[W/2+x1*k*s,H/2+y1*k*s,z2]});
+  g.clearRect(0,0,W,H);
+  for(let i=0;i<U;i++)for(let j=0;j<V;j++){const A=Q[i*V+j];for(const D of[Q[((i+1)%U)*V+j],Q[i*V+(j+1)%V]]){const al=.06+.22*(1-(A[2]+D[2]+2.84)/5.68);g.strokeStyle='rgba(255,255,255,'+Math.max(.04,Math.min(.3,al))+')';g.beginPath();g.moveTo(A[0],A[1]);g.lineTo(D[0],D[1]);g.stroke()}}
+};
+size();addEventListener('resize',()=>{size();if(R)draw(0)});
+if(R)draw(0);else(function loop(t){if(scrollY<innerHeight*1.1)draw(t);requestAnimationFrame(loop)})(0);
+
+/* services: stepper with arrows, counter and mouse drag */
+const track=$('.services-grid');
+if(track){
+  const cards=$$('.service-card',track),st=d.createElement('div');st.className='stepper';
+  const mk=(l,p)=>{const b=d.createElement('button');b.type='button';b.className='step-btn';b.setAttribute('aria-label',l);b.innerHTML=ICON(p);return b};
+  const pv=mk('Previous','M19 12H5M11 6l-6 6 6 6'),nx=mk('Next','M5 12h14M13 6l6 6-6 6'),ct=d.createElement('span');ct.className='count';ct.setAttribute('aria-hidden','true');
+  st.append(pv,ct,nx);track.after(st);
+  const step=()=>cards[1].offsetLeft-cards[0].offsetLeft;
+  const upd=()=>{const end=track.scrollLeft+track.clientWidth>=track.scrollWidth-4,i=end?cards.length-1:Math.min(cards.length-1,Math.max(0,Math.round(track.scrollLeft/step())));ct.textContent=p2(i+1)+' / '+p2(cards.length);pv.disabled=track.scrollLeft<4;nx.disabled=end};
+  track.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+  pv.onclick=()=>track.scrollBy({left:-step(),behavior:'smooth'});nx.onclick=()=>track.scrollBy({left:step(),behavior:'smooth'});
+  let down=false,x0=0,l0=0;
+  track.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;x0=e.clientX;l0=track.scrollLeft;track.classList.add('drag')});
+  addEventListener('pointermove',e=>{if(down)track.scrollLeft=l0-(e.clientX-x0)});
+  addEventListener('pointerup',()=>{down=false;track.classList.remove('drag')});
+}
+
+/* cursor spotlight on cards, fill-from-cursor + magnetic buttons */
+$$('.service-card,.product-card,.testimonial,.cta-section').forEach(el=>el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--mx',e.clientX-r.left+'px');el.style.setProperty('--my',e.clientY-r.top+'px')}));
+$$('.btn').forEach(b=>{
+  b.addEventListener('pointerenter',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--x',e.clientX-r.left+'px');b.style.setProperty('--y',e.clientY-r.top+'px')});
+  if(fine&&!R){b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+(e.clientX-r.left-r.width/2)*.16+'px,'+(e.clientY-r.top-r.height/2)*.26+'px)'});b.addEventListener('pointerleave',()=>{b.style.transform=''})}
+});
+
+/* cursor ring */
+if(fine&&!R){
+  const ring=d.createElement('div');ring.className='ring';ring.setAttribute('aria-hidden','true');d.body.appendChild(ring);let x=0,y=0,tx=0,ty=0;
+  addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;ring.classList.add('on');ring.classList.toggle('big',!!e.target.closest('a,button,.service-card,.product-card,.proof-card'))});
+  d.documentElement.addEventListener('mouseleave',()=>ring.classList.remove('on'));
+  (function f(){x+=(tx-x)*.18;y+=(ty-y)*.18;ring.style.transform='translate3d('+x+'px,'+y+'px,0)';requestAnimationFrame(f)})();
+}
+
+/* section header reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+$$('.section-header').forEach(h=>io.observe(h));
+})();
+</script>
+</body>
+</html>
