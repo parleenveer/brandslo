@@ -1,2 +1,2 @@
 # brandslo
-Official Brandslo Website
+Brandslo Website
